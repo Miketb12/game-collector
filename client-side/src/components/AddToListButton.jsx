@@ -6,6 +6,7 @@ function AddToListButton({ gameId, userId, authToken, actionType }) {
   const [isAdded, setIsAdded] = useState(false);
   const [isInOwnedList, setIsInOwnedList] = useState(false);
   const [isInWishList, setIsInWishList] = useState(false);
+  const [notice, setNotice] = useState('');
 
   useEffect(() => {
     // Check if the game is already in the owned list
@@ -36,10 +37,10 @@ function AddToListButton({ gameId, userId, authToken, actionType }) {
 
   const handleAction = () => {
     if (isInOwnedList) {
-      alert('This game is already in your Owned List.');
+      setNotice('This game is already in your Owned List.');
       return;
     }else if (isInWishList) {
-      alert('This game is already in your Wish List')
+      setNotice('This game is already in your Wish List.');
       return;
     }
 
@@ -70,6 +71,7 @@ function AddToListButton({ gameId, userId, authToken, actionType }) {
           Add to {actionType === 'addToWishList' ? 'Wish List' : 'OwnedList'}
         </button>
       )}
+      {notice && <p className='list-notice' role='status'>{notice}</p>}
     </div>
   );
 }

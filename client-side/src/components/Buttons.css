@@ -46,3 +46,9 @@
     margin-right: 10px; /* Add spacing between the buttons */
   }
   
+/* Inline notice shown under the add-to-list buttons */
+.list-notice {
+  margin: 6px 0 0;
+  font-size: 0.9rem;
+  color: #b3261e;
+}

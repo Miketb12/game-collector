@@ -15,7 +15,6 @@ const LogoutButton = () => {
     localStorage.removeItem("authToken");
     localStorage.removeItem("userName");
     localStorage.removeItem("userId");
-    alert("You have Logout!");
   };
 
   const handleMouseEnter = (event) => {
