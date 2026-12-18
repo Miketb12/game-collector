@@ -16,6 +16,7 @@ import SearchResultsPage from './components/SearchResultsPage';
 import GameVideo from './pages/GameVideo';
 
 import DevelopersPage from './pages/DevelopersPage';
+import NotFoundPage from './pages/NotFoundPage';
 function App() {
   return (
     <Layout>
@@ -33,6 +34,7 @@ function App() {
         <Route path="/search-results" element ={<SearchResultsPage/>}/>;
         <Route path='/game/video' element={<GameVideo/>}/>;
         <Route path="/developers" element={<DevelopersPage/>} />
+        <Route path="*" element={<NotFoundPage />} />
       </Routes>
       </Layout>
   );
