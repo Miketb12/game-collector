@@ -47,7 +47,7 @@ function SearchResults( ) {
       <div className="search-results-container">
         <h3 style={{ color: 'gold', marginBottom: '30px', marginTop: '30px'}}>Search Results:</h3>
         {loading ? (
-          <p>Loading...</p>
+          <p role="status">Loading search results...</p>
         ) : error ? (
           <p>Error: {error.message}</p>
         ) : (

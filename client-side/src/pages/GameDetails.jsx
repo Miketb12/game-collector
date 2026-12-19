@@ -69,7 +69,7 @@ function GameInfoDetails() {
   }, [gameId]);
 
   if (loading) {
-    return <p>Loading...</p>;
+    return <p role="status">Loading game details...</p>;
   }
 
   if (error) {

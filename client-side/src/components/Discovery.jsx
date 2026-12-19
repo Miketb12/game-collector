@@ -79,7 +79,7 @@ function DiscoverySearch() {
   };
 
   if (loading) {
-    return <p>Loading...</p>; // You can show a loading indicator here
+    return <p role="status">Loading discovery games...</p>;
   }
 
   if (error) {

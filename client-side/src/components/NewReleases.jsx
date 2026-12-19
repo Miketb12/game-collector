@@ -80,7 +80,7 @@ function NewReleases() {
   };
 
   if (loading) {
-    return <p>Loading...</p>;
+    return <p role="status">Loading new releases...</p>;
   }
 
   if (error) {

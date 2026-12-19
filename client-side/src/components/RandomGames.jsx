@@ -116,7 +116,7 @@ function RandomGames() {
   };
 
   if (loading) {
-    return <p>Loading...</p>; // You can show a loading indicator here
+    return <p role="status">Loading random games...</p>;
   }
 
   if (error) {
