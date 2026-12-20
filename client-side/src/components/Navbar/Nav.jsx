@@ -17,7 +17,7 @@ const Nav = () => {
           alignItems: "center",
         }}
       >
-        <img className="logo-img" src={logo}></img>
+        <img className="logo-img" src={logo} alt="Game Collection App logo" />
         <h1 style={{ color: "gold" }}>GAME COLLECTION APP</h1>
       </div>
       <nav>

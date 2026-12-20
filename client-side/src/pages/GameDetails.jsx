@@ -81,7 +81,7 @@ function GameInfoDetails() {
       <br />
       <div className="container-game-details">
         <div className="box-1">
-          <img src={game.background_image} alt={`Image ${game.name}`} />
+          <img src={game.background_image} alt={`${game.name} cover art`} />
         </div>
         <div className="box-2">
           <div className="game-name">
@@ -151,7 +151,7 @@ function GameInfoDetails() {
    
     <img
       src={game.background_image_additional}
-      alt={`Image ${game.name}`}
+      alt={`${game.name} cover art`}
       onClick={() => setModalOpen(true)}
     />
   )}
@@ -161,7 +161,7 @@ function GameInfoDetails() {
         <div className="modal" onClick={() => setModalOpen(false)}>
           <img
             src={game.background_image_additional}
-            alt={`Image ${game.name}`}
+            alt={`${game.name} cover art`}
             onClick={() => setModalOpen(false)}
             
           />
@@ -186,7 +186,7 @@ export default GameInfoDetails;
     />
   ))} */}
 
-          {/* <img src={game.background_image_additional} alt={`Image ${game.name}`} /> */}
+          {/* <img src={game.background_image_additional} alt={`${game.name} cover art`} /> */}
           {/* I can use this map below to grab other images in the file. */}
           {/* {game.genres.map((name) => (
             <span key={genre.genre.id}>{platform.platform.name}</span>
@@ -213,7 +213,7 @@ export default GameInfoDetails;
             <p>Rating: {game.rating} / {game.rating_top}</p>
           </div>
           <div>
-            <img src={game.background_image_additional} alt={`Image ${game.name}`} />
+            <img src={game.background_image_additional} alt={`${game.name} cover art`} />
           </div>
         </div>
       </div> */

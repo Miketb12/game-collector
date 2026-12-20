@@ -71,6 +71,7 @@ const SignupPage = () => {
         <input
           type="password"
           placeholder="Confirm Password"
+          aria-label="Confirm password"
           value={confirmPassword}
           onChange={(e) => setConfirmPassword(e.target.value)}
         />

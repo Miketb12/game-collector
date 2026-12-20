@@ -74,7 +74,7 @@ const UserProfile = () => {
                       <div className="game-image">
                         <img
                           src={ownedItem.game.imgUrl}
-                          alt={`Image ${ownedItem.game.name}`}
+                          alt={`${ownedItem.game.name} cover art`}
                         />
                       </div>
 
@@ -148,7 +148,7 @@ const UserProfile = () => {
                       <div className="game-image">
                         <img
                           src={wishListItem.game.imgUrl}
-                          alt={`Image ${wishListItem.game.name}`}
+                          alt={`${wishListItem.game.name} cover art`}
                         />
                       </div>
 

@@ -26,6 +26,7 @@ function SearchBar() {
       <input
         type="text"
         placeholder="Search for a game..."
+        aria-label="Search for a game"
         value={query}
         onChange={(e) => setQuery(e.target.value)}
         onKeyPress={handleKeyPress}

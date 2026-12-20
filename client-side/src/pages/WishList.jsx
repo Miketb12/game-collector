@@ -34,7 +34,7 @@ const WishList = () => {
             <div>
             <img
               src={item.game.imgUrl}
-              alt={`Image ${item.name}`}
+              alt={`${item.name} cover art`}
               className="container-box-img"
             />
             </div>
