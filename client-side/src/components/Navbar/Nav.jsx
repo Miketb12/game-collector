@@ -25,7 +25,7 @@ const Nav = () => {
         {/* <a href="http://localhost:5173/register">Register</a>  */}
         <div className="dropdown">
           <a href="http://localhost:5173/user-detail" className="dropbtn">
-            UserPage
+            User Page
           </a>
           <div className="dropdown-content">
             <a href="http://localhost:5173/owned-list">Owned Games</a>
@@ -56,7 +56,7 @@ const Nav = () => {
           </div>
         ) : (
           <div>
-            <a href="http://localhost:5173/login">Login/SignUp</a>
+            <a href="http://localhost:5173/login">Log In / Sign Up</a>
           </div>
         )}
       </nav>

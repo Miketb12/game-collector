@@ -35,7 +35,7 @@ const LogoutButton = () => {
       onClick={handleLogout}
     >
       <a href="http://localhost:5173/" style={{ textAlign: "center" }}>
-        Logout
+        Log Out
       </a>
     </button>
   );

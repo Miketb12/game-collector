@@ -53,7 +53,7 @@ const Login = () => {
 
   return (
     <div className="login-form">
-      <h2>Login</h2>
+      <h2>Log In</h2>
       {message && (
         <p className={`form-message ${message.type}`} role={message.type === 'error' ? 'alert' : 'status'}>
           {message.text}
@@ -63,7 +63,7 @@ const Login = () => {
       <p>Username</p>
         <input
           type="userName"
-          placeholder="UserName"
+          placeholder="Username"
           value={userName}
           onChange={(e) => setUserName(e.target.value)}
         />
@@ -75,7 +75,7 @@ const Login = () => {
           onChange={(e) => setPassword(e.target.value)}
         />
       
-      <button type = "Submit" onClick={handleLogin}>Login</button>
+      <button type = "Submit" onClick={handleLogin}>Log In</button>
       <button type='button' onClick={handleCreateAccount}>Create Account</button>
       </form>
     </div>

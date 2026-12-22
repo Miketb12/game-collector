@@ -65,10 +65,10 @@ function AddToListButton({ gameId, userId, authToken, actionType }) {
   return (
     <div>
       {isAdded ? (
-        <div className='box-button-added'>Added to {actionType === 'addToWishList' ? 'WishList' : 'OwnedList'}</div>
+        <div className='box-button-added'>Added to {actionType === 'addToWishList' ? 'Wish List' : 'Owned List'}</div>
       ) : (
         <button onClick={handleAction}>
-          Add to {actionType === 'addToWishList' ? 'Wish List' : 'OwnedList'}
+          Add to {actionType === 'addToWishList' ? 'Wish List' : 'Owned List'}
         </button>
       )}
       {notice && <p className='list-notice' role='status'>{notice}</p>}

@@ -112,7 +112,7 @@ const UserProfile = () => {
                             >
                               {expandedDescriptions[index]
                                 ? "Read less"
-                                : "......Read more"}
+                                : "... Read more"}
                             </button>
                           )}
                         </p>
@@ -130,7 +130,7 @@ const UserProfile = () => {
               </ul>
             </div>
           ) : (
-            <p style={{ color: "blue" }}>No items in your owned list.</p>
+            <p style={{ color: "blue" }}>Your Owned List is empty.</p>
           )}
           <br></br>
           <br></br>
@@ -184,7 +184,7 @@ const UserProfile = () => {
                             >
                               {expandedDescriptions[index]
                                 ? "Read less"
-                                : "......Read more"}
+                                : "... Read more"}
                             </button>
                           )}
                         </p>
@@ -205,7 +205,7 @@ const UserProfile = () => {
               </ul>
             </div>
           ) : (
-            <p style={{ color: "blue" }}>No items in your wishlist.</p>
+            <p style={{ color: "blue" }}>Your Wish List is empty.</p>
           )}
         </>
       ) : (

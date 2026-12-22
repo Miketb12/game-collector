@@ -97,7 +97,7 @@ function NewReleases() {
             textDecoration: "underline",
           }}
         >
-          New Released Games
+          New Releases
         </h2>
       </div>
 
@@ -124,7 +124,7 @@ function NewReleases() {
                   }}
                 >
                   <p>
-                    Date Released: {""}
+                    Release Date: {""}
                     {game.released}
                   </p>
                 </div>

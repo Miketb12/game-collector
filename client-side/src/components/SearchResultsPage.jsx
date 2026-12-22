@@ -45,7 +45,7 @@ function SearchResults( ) {
         <SearchBar />
       </div>
       <div className="search-results-container">
-        <h3 style={{ color: 'gold', marginBottom: '30px', marginTop: '30px'}}>Search Results:</h3>
+        <h3 style={{ color: 'gold', marginBottom: '30px', marginTop: '30px'}}>Search Results</h3>
         {loading ? (
           <p role="status">Loading search results...</p>
         ) : error ? (
@@ -64,7 +64,7 @@ function SearchResults( ) {
           <p>ID: {result.id}</p>
           
           
-          <p>Released Date: {result.released}</p>
+          <p>Release Date: {result.released}</p>
         </div>
                 </div>
               </li>
