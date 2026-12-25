@@ -10,7 +10,7 @@ function SearchResults( ) {
   const [result, setResult] = useState({ query: null, results: [], error: null });
   
   const [searchParams] = useSearchParams();
-  const query = searchParams.get('query');
+  const query = searchParams.get('query')?.trim();
   const isCurrent = result.query === query;
   const loading = Boolean(query) && !isCurrent;
   const error = isCurrent ? result.error : null;
