@@ -11,7 +11,11 @@ function SearchBar() {
  const navigate = useNavigate();
 
   const handleSearch = () => {
-    navigate(`/search-results?query=${encodeURIComponent(query)}`);
+    const trimmedQuery = query.trim();
+    if (!trimmedQuery) {
+      return;
+    }
+    navigate(`/search-results?query=${encodeURIComponent(trimmedQuery)}`);
     
   };
 
