@@ -17,6 +17,7 @@ import GameVideo from './pages/GameVideo';
 
 import DevelopersPage from './pages/DevelopersPage';
 import NotFoundPage from './pages/NotFoundPage';
+import RequireAuth from './components/RequireAuth';
 function App() {
   return (
     <Layout>
@@ -28,9 +29,9 @@ function App() {
         <Route path="/game-detail/:gameId" element={<GameDetail />} />
         <Route path="/random-games" element={<RandomGames />} /> {/* Add a new route for RandomGames */}
         <Route path="/new-games" element={<NewReleases />} /> {/* Add a new route for RandomGames */}
-        <Route path="/user-detail" element={<UserProfile />} />;
-        <Route path="/wish-list" element ={<WishList/>}/>;
-        <Route path="/owned-list" element ={<OwnedList/>}/>;
+        <Route path="/user-detail" element={<RequireAuth><UserProfile /></RequireAuth>} />;
+        <Route path="/wish-list" element ={<RequireAuth><WishList/></RequireAuth>}/>;
+        <Route path="/owned-list" element ={<RequireAuth><OwnedList/></RequireAuth>}/>;
         <Route path="/search-results" element ={<SearchResultsPage/>}/>;
         <Route path='/game/video' element={<GameVideo/>}/>;
         <Route path="/developers" element={<DevelopersPage/>} />
