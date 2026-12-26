@@ -23,15 +23,17 @@ const Nav = () => {
       <nav>
         <a href="http://localhost:5173/">Home</a>
         {/* <a href="http://localhost:5173/register">Register</a>  */}
-        <div className="dropdown">
-          <a href="http://localhost:5173/user-detail" className="dropbtn">
-            User Page
-          </a>
-          <div className="dropdown-content">
-            <a href="http://localhost:5173/owned-list">Owned Games</a>
-            <a href="http://localhost:5173/wish-list">Wish List</a>
+        {authToken && (
+          <div className="dropdown">
+            <a href="http://localhost:5173/user-detail" className="dropbtn">
+              User Page
+            </a>
+            <div className="dropdown-content">
+              <a href="http://localhost:5173/owned-list">Owned Games</a>
+              <a href="http://localhost:5173/wish-list">Wish List</a>
+            </div>
           </div>
-        </div>
+        )}
         <a href="http://localhost:5173/developers">About Us</a>
         {authToken ? (
           <div className="user-dropdown">
